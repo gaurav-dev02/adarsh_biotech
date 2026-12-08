@@ -1,0 +1,19 @@
+body{margin:0;padding:10px 0;background:#dfe7f1;font-family:Verdana,Arial,sans-serif;font-size:13px;line-height:1.5;color:#000}
+#wrap{width:780px;max-width:100%;margin:0 auto;background:#fff;border:1px solid #7a8aa0}
+#header{background:#1f4d2b;color:#fff;padding:18px 20px;border-bottom:3px solid #c9a227}
+#header h1{margin:0;font:bold 28px Georgia,"Times New Roman",serif}
+#header p{margin:4px 0 0;font:italic 13px Georgia,"Times New Roman",serif;color:#d6e6d9}
+#nav{background:#e8eef5;border-bottom:1px solid #7a8aa0;padding:7px 20px;text-align:center}
+#content{padding:15px 20px}
+h2{font:bold 20px Georgia,"Times New Roman",serif;color:#1f4d2b;margin:0 0 10px;border-bottom:1px solid #1f4d2b;padding-bottom:3px}
+h3{font:bold 15px Georgia,"Times New Roman",serif;color:#1f4d2b;margin:20px 0 6px}
+a{color:#0000cc;text-decoration:underline}a:visited{color:#660099}a:hover{color:#cc0000}
+hr{border:0;border-top:1px solid #999;margin:15px 0}
+.box{border:1px solid #7a8aa0;background:#f4f7fb;padding:10px 14px;margin:15px 0}
+.box h3{margin-top:0}
+table.data{width:100%;border-collapse:collapse;margin:10px 0}
+table.data th,table.data td{border:1px solid #7a8aa0;padding:6px 8px;text-align:left;vertical-align:top}
+table.data th{background:#e8eef5}
+.note{color:#b00000;font-weight:bold}
+#footer{background:#e8eef5;border-top:1px solid #7a8aa0;padding:10px 20px;text-align:center;font-size:11px}
+@media (max-width:800px){body{padding:0}#wrap{width:100%;border-left:0;border-right:0}#header h1{font-size:22px}#content{padding:12px}table.data{font-size:12px}}
